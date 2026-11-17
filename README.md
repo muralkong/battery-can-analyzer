@@ -67,3 +67,9 @@ JSON 스키마는 ID마다 DLC, 기대 전송 주기, 신호 이름·시작 바�
 - `demo_input/`: 데모 실행 시 사용된 CSV와 규격
 
 핵심 코드는 `app.py`, 화면 생성은 `reporting.py`, 회귀 검증은 `tests/`에 있습니다. 특정 제조사 프로토콜을 추가하려면 공개 가능한 규격을 별도 JSON으로 정의하고 실제 캡처 로그로 교차 검증해야 합니다.
+
+## 자동 검증과 Windows 실행 파일
+
+`main`에 push하면 [Linux 시험·데모](https://github.com/muralkong/battery-can-analyzer/actions/workflows/test.yml)와 [Windows EXE 빌드](https://github.com/muralkong/battery-can-analyzer/actions/workflows/windows-exe.yml)가 실행됩니다. Windows 워크플로는 단위시험 → EXE 빌드 → EXE 명령줄 데모 실행을 거칩니다. 실제 성공 여부는 해당 Actions 실행 결과에서 확인합니다.
+
+성공한 Windows 실행의 **Artifacts**에서 `battery-can-analyzer-windows` ZIP을 내려받아 전체를 압축 해제하고 `dist/run_demo_windows.bat`을 실행합니다. 결과물 보관 기간은 14일이며, 소스 실행과 직접 재빌드 방법은 [BUILDING.md](BUILDING.md)에 있습니다.

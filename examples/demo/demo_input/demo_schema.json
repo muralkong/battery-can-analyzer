@@ -1,0 +1,111 @@
+{
+  "name": "Portfolio demo battery protocol",
+  "version": "1.0",
+  "origin": "Self-defined educational messages; not an OEM protocol",
+  "messages": {
+    "0x100": {
+      "name": "Pack status",
+      "dlc": 8,
+      "period_s": 0.1,
+      "signals": [
+        {
+          "name": "pack_voltage_v",
+          "start_byte": 0,
+          "length": 2,
+          "endian": "little",
+          "signed": false,
+          "scale": 0.01,
+          "offset": 0,
+          "unit": "V"
+        },
+        {
+          "name": "pack_current_a",
+          "start_byte": 2,
+          "length": 2,
+          "endian": "little",
+          "signed": true,
+          "scale": 0.1,
+          "offset": 0,
+          "unit": "A"
+        },
+        {
+          "name": "soc_pct",
+          "start_byte": 4,
+          "length": 1,
+          "endian": "little",
+          "signed": false,
+          "scale": 0.5,
+          "offset": 0,
+          "unit": "%"
+        },
+        {
+          "name": "protection_flags",
+          "start_byte": 5,
+          "length": 1,
+          "endian": "little",
+          "signed": false,
+          "scale": 1,
+          "offset": 0,
+          "unit": "bitmask"
+        },
+        {
+          "name": "temperature_c",
+          "start_byte": 6,
+          "length": 1,
+          "endian": "little",
+          "signed": true,
+          "scale": 1,
+          "offset": 0,
+          "unit": "degC"
+        }
+      ]
+    },
+    "0x200": {
+      "name": "Cell voltages (selected four cells)",
+      "dlc": 8,
+      "period_s": 0.2,
+      "signals": [
+        {
+          "name": "cell_1_v",
+          "start_byte": 0,
+          "length": 2,
+          "endian": "little",
+          "signed": false,
+          "scale": 0.001,
+          "offset": 0,
+          "unit": "V"
+        },
+        {
+          "name": "cell_2_v",
+          "start_byte": 2,
+          "length": 2,
+          "endian": "little",
+          "signed": false,
+          "scale": 0.001,
+          "offset": 0,
+          "unit": "V"
+        },
+        {
+          "name": "cell_3_v",
+          "start_byte": 4,
+          "length": 2,
+          "endian": "little",
+          "signed": false,
+          "scale": 0.001,
+          "offset": 0,
+          "unit": "V"
+        },
+        {
+          "name": "cell_4_v",
+          "start_byte": 6,
+          "length": 2,
+          "endian": "little",
+          "signed": false,
+          "scale": 0.001,
+          "offset": 0,
+          "unit": "V"
+        }
+      ]
+    }
+  }
+}

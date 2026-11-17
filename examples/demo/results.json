@@ -1,0 +1,3260 @@
+{
+  "schema_name": "Portfolio demo battery protocol",
+  "input": "output/demo_input/demo_can.csv",
+  "statistics": {
+    "parsed_frames": 88,
+    "decoded_frames": 86,
+    "unknown_frames": 1,
+    "malformed_frames": 3,
+    "gap_events": 2,
+    "estimated_missing_frames": 6,
+    "valid_frames_by_id": {
+      "0x100": 56,
+      "0x200": 30
+    }
+  },
+  "timing_policy": "Stable-sort valid rows by time; compare valid decoded frames independently per CAN identifier. Missing count is a periodic-traffic estimate, not proof of bus loss.",
+  "gap_multiplier": 1.5,
+  "decoded": [
+    {
+      "timestamp_s": 0.0,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.2,
+        "pack_current_a": -5.0,
+        "soc_pct": 77.0,
+        "protection_flags": 0,
+        "temperature_c": 25
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 0.0,
+      "can_id": "0x200",
+      "message": "Cell voltages (selected four cells)",
+      "values": {
+        "cell_1_v": 3.2800000000000002,
+        "cell_2_v": 3.286,
+        "cell_3_v": 3.2920000000000003,
+        "cell_4_v": 3.298
+      },
+      "units": {
+        "cell_1_v": "V",
+        "cell_2_v": "V",
+        "cell_3_v": "V",
+        "cell_4_v": "V"
+      }
+    },
+    {
+      "timestamp_s": 0.1,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.2,
+        "pack_current_a": -5.1000000000000005,
+        "soc_pct": 77.0,
+        "protection_flags": 0,
+        "temperature_c": 25
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 0.2,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.19,
+        "pack_current_a": -5.300000000000001,
+        "soc_pct": 77.0,
+        "protection_flags": 0,
+        "temperature_c": 25
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 0.2,
+      "can_id": "0x200",
+      "message": "Cell voltages (selected four cells)",
+      "values": {
+        "cell_1_v": 3.279,
+        "cell_2_v": 3.285,
+        "cell_3_v": 3.291,
+        "cell_4_v": 3.297
+      },
+      "units": {
+        "cell_1_v": "V",
+        "cell_2_v": "V",
+        "cell_3_v": "V",
+        "cell_4_v": "V"
+      }
+    },
+    {
+      "timestamp_s": 0.3,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.19,
+        "pack_current_a": -5.4,
+        "soc_pct": 77.0,
+        "protection_flags": 0,
+        "temperature_c": 25
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 0.4,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.19,
+        "pack_current_a": -5.6000000000000005,
+        "soc_pct": 77.0,
+        "protection_flags": 0,
+        "temperature_c": 25
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 0.4,
+      "can_id": "0x200",
+      "message": "Cell voltages (selected four cells)",
+      "values": {
+        "cell_1_v": 3.278,
+        "cell_2_v": 3.2840000000000003,
+        "cell_3_v": 3.29,
+        "cell_4_v": 3.2960000000000003
+      },
+      "units": {
+        "cell_1_v": "V",
+        "cell_2_v": "V",
+        "cell_3_v": "V",
+        "cell_4_v": "V"
+      }
+    },
+    {
+      "timestamp_s": 0.5,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.18,
+        "pack_current_a": -5.7,
+        "soc_pct": 77.0,
+        "protection_flags": 0,
+        "temperature_c": 25
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 0.6,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.18,
+        "pack_current_a": -5.800000000000001,
+        "soc_pct": 76.5,
+        "protection_flags": 0,
+        "temperature_c": 25
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 0.6,
+      "can_id": "0x200",
+      "message": "Cell voltages (selected four cells)",
+      "values": {
+        "cell_1_v": 3.278,
+        "cell_2_v": 3.2840000000000003,
+        "cell_3_v": 3.29,
+        "cell_4_v": 3.2960000000000003
+      },
+      "units": {
+        "cell_1_v": "V",
+        "cell_2_v": "V",
+        "cell_3_v": "V",
+        "cell_4_v": "V"
+      }
+    },
+    {
+      "timestamp_s": 0.7,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.18,
+        "pack_current_a": -6.0,
+        "soc_pct": 76.5,
+        "protection_flags": 0,
+        "temperature_c": 25
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 0.8,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.17,
+        "pack_current_a": -6.1000000000000005,
+        "soc_pct": 76.5,
+        "protection_flags": 0,
+        "temperature_c": 25
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 0.8,
+      "can_id": "0x200",
+      "message": "Cell voltages (selected four cells)",
+      "values": {
+        "cell_1_v": 3.277,
+        "cell_2_v": 3.283,
+        "cell_3_v": 3.289,
+        "cell_4_v": 3.295
+      },
+      "units": {
+        "cell_1_v": "V",
+        "cell_2_v": "V",
+        "cell_3_v": "V",
+        "cell_4_v": "V"
+      }
+    },
+    {
+      "timestamp_s": 0.9,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.17,
+        "pack_current_a": -6.2,
+        "soc_pct": 76.5,
+        "protection_flags": 0,
+        "temperature_c": 25
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 1.0,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.16,
+        "pack_current_a": -6.300000000000001,
+        "soc_pct": 76.5,
+        "protection_flags": 0,
+        "temperature_c": 25
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 1.0,
+      "can_id": "0x200",
+      "message": "Cell voltages (selected four cells)",
+      "values": {
+        "cell_1_v": 3.2760000000000002,
+        "cell_2_v": 3.282,
+        "cell_3_v": 3.2880000000000003,
+        "cell_4_v": 3.294
+      },
+      "units": {
+        "cell_1_v": "V",
+        "cell_2_v": "V",
+        "cell_3_v": "V",
+        "cell_4_v": "V"
+      }
+    },
+    {
+      "timestamp_s": 1.1,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.16,
+        "pack_current_a": -6.300000000000001,
+        "soc_pct": 76.5,
+        "protection_flags": 0,
+        "temperature_c": 25
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 1.2,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.16,
+        "pack_current_a": -6.4,
+        "soc_pct": 76.5,
+        "protection_flags": 0,
+        "temperature_c": 25
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 1.2,
+      "can_id": "0x200",
+      "message": "Cell voltages (selected four cells)",
+      "values": {
+        "cell_1_v": 3.275,
+        "cell_2_v": 3.281,
+        "cell_3_v": 3.287,
+        "cell_4_v": 3.293
+      },
+      "units": {
+        "cell_1_v": "V",
+        "cell_2_v": "V",
+        "cell_3_v": "V",
+        "cell_4_v": "V"
+      }
+    },
+    {
+      "timestamp_s": 1.3,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.150000000000002,
+        "pack_current_a": -6.4,
+        "soc_pct": 76.5,
+        "protection_flags": 0,
+        "temperature_c": 25
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 1.4,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.150000000000002,
+        "pack_current_a": -6.5,
+        "soc_pct": 76.5,
+        "protection_flags": 0,
+        "temperature_c": 25
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 1.4,
+      "can_id": "0x200",
+      "message": "Cell voltages (selected four cells)",
+      "values": {
+        "cell_1_v": 3.274,
+        "cell_2_v": 3.2800000000000002,
+        "cell_3_v": 3.286,
+        "cell_4_v": 3.2920000000000003
+      },
+      "units": {
+        "cell_1_v": "V",
+        "cell_2_v": "V",
+        "cell_3_v": "V",
+        "cell_4_v": "V"
+      }
+    },
+    {
+      "timestamp_s": 1.5,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.150000000000002,
+        "pack_current_a": -6.5,
+        "soc_pct": 76.0,
+        "protection_flags": 0,
+        "temperature_c": 25
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 1.6,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.14,
+        "pack_current_a": -6.5,
+        "soc_pct": 76.0,
+        "protection_flags": 0,
+        "temperature_c": 25
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 1.6,
+      "can_id": "0x200",
+      "message": "Cell voltages (selected four cells)",
+      "values": {
+        "cell_1_v": 3.274,
+        "cell_2_v": 3.2800000000000002,
+        "cell_3_v": 3.286,
+        "cell_4_v": 3.2920000000000003
+      },
+      "units": {
+        "cell_1_v": "V",
+        "cell_2_v": "V",
+        "cell_3_v": "V",
+        "cell_4_v": "V"
+      }
+    },
+    {
+      "timestamp_s": 1.7,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.14,
+        "pack_current_a": -6.5,
+        "soc_pct": 76.0,
+        "protection_flags": 0,
+        "temperature_c": 25
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 1.8,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.14,
+        "pack_current_a": -6.5,
+        "soc_pct": 76.0,
+        "protection_flags": 0,
+        "temperature_c": 25
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 1.8,
+      "can_id": "0x200",
+      "message": "Cell voltages (selected four cells)",
+      "values": {
+        "cell_1_v": 3.273,
+        "cell_2_v": 3.279,
+        "cell_3_v": 3.285,
+        "cell_4_v": 3.291
+      },
+      "units": {
+        "cell_1_v": "V",
+        "cell_2_v": "V",
+        "cell_3_v": "V",
+        "cell_4_v": "V"
+      }
+    },
+    {
+      "timestamp_s": 1.9,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.13,
+        "pack_current_a": -6.4,
+        "soc_pct": 76.0,
+        "protection_flags": 0,
+        "temperature_c": 25
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 2.0,
+      "can_id": "0x200",
+      "message": "Cell voltages (selected four cells)",
+      "values": {
+        "cell_1_v": 3.2720000000000002,
+        "cell_2_v": 3.278,
+        "cell_3_v": 3.2840000000000003,
+        "cell_4_v": 3.29
+      },
+      "units": {
+        "cell_1_v": "V",
+        "cell_2_v": "V",
+        "cell_3_v": "V",
+        "cell_4_v": "V"
+      }
+    },
+    {
+      "timestamp_s": 2.2,
+      "can_id": "0x200",
+      "message": "Cell voltages (selected four cells)",
+      "values": {
+        "cell_1_v": 3.271,
+        "cell_2_v": 3.277,
+        "cell_3_v": 3.283,
+        "cell_4_v": 3.289
+      },
+      "units": {
+        "cell_1_v": "V",
+        "cell_2_v": "V",
+        "cell_3_v": "V",
+        "cell_4_v": "V"
+      }
+    },
+    {
+      "timestamp_s": 2.4,
+      "can_id": "0x200",
+      "message": "Cell voltages (selected four cells)",
+      "values": {
+        "cell_1_v": 3.27,
+        "cell_2_v": 3.2760000000000002,
+        "cell_3_v": 3.282,
+        "cell_4_v": 3.2880000000000003
+      },
+      "units": {
+        "cell_1_v": "V",
+        "cell_2_v": "V",
+        "cell_3_v": "V",
+        "cell_4_v": "V"
+      }
+    },
+    {
+      "timestamp_s": 2.5,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.11,
+        "pack_current_a": -5.9,
+        "soc_pct": 76.0,
+        "protection_flags": 0,
+        "temperature_c": 26
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 2.6,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.11,
+        "pack_current_a": -5.800000000000001,
+        "soc_pct": 75.5,
+        "protection_flags": 0,
+        "temperature_c": 26
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 2.6,
+      "can_id": "0x200",
+      "message": "Cell voltages (selected four cells)",
+      "values": {
+        "cell_1_v": 3.27,
+        "cell_2_v": 3.2760000000000002,
+        "cell_3_v": 3.282,
+        "cell_4_v": 3.2880000000000003
+      },
+      "units": {
+        "cell_1_v": "V",
+        "cell_2_v": "V",
+        "cell_3_v": "V",
+        "cell_4_v": "V"
+      }
+    },
+    {
+      "timestamp_s": 2.7,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.11,
+        "pack_current_a": -5.6000000000000005,
+        "soc_pct": 75.5,
+        "protection_flags": 0,
+        "temperature_c": 26
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 2.8,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.1,
+        "pack_current_a": -5.5,
+        "soc_pct": 75.5,
+        "protection_flags": 0,
+        "temperature_c": 26
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 2.8,
+      "can_id": "0x200",
+      "message": "Cell voltages (selected four cells)",
+      "values": {
+        "cell_1_v": 3.269,
+        "cell_2_v": 3.275,
+        "cell_3_v": 3.281,
+        "cell_4_v": 3.287
+      },
+      "units": {
+        "cell_1_v": "V",
+        "cell_2_v": "V",
+        "cell_3_v": "V",
+        "cell_4_v": "V"
+      }
+    },
+    {
+      "timestamp_s": 2.9,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.1,
+        "pack_current_a": -5.4,
+        "soc_pct": 75.5,
+        "protection_flags": 0,
+        "temperature_c": 26
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 3.0,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.1,
+        "pack_current_a": -5.2,
+        "soc_pct": 75.5,
+        "protection_flags": 0,
+        "temperature_c": 26
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 3.1,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.09,
+        "pack_current_a": -5.1000000000000005,
+        "soc_pct": 75.5,
+        "protection_flags": 0,
+        "temperature_c": 26
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 3.2,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.09,
+        "pack_current_a": -4.9,
+        "soc_pct": 75.5,
+        "protection_flags": 0,
+        "temperature_c": 26
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 3.2,
+      "can_id": "0x200",
+      "message": "Cell voltages (selected four cells)",
+      "values": {
+        "cell_1_v": 3.267,
+        "cell_2_v": 3.273,
+        "cell_3_v": 3.279,
+        "cell_4_v": 3.285
+      },
+      "units": {
+        "cell_1_v": "V",
+        "cell_2_v": "V",
+        "cell_3_v": "V",
+        "cell_4_v": "V"
+      }
+    },
+    {
+      "timestamp_s": 3.3,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.080000000000002,
+        "pack_current_a": -4.800000000000001,
+        "soc_pct": 75.5,
+        "protection_flags": 0,
+        "temperature_c": 26
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 3.4,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.080000000000002,
+        "pack_current_a": -4.6000000000000005,
+        "soc_pct": 75.5,
+        "protection_flags": 0,
+        "temperature_c": 26
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 3.4,
+      "can_id": "0x200",
+      "message": "Cell voltages (selected four cells)",
+      "values": {
+        "cell_1_v": 3.266,
+        "cell_2_v": 3.2720000000000002,
+        "cell_3_v": 3.278,
+        "cell_4_v": 3.2840000000000003
+      },
+      "units": {
+        "cell_1_v": "V",
+        "cell_2_v": "V",
+        "cell_3_v": "V",
+        "cell_4_v": "V"
+      }
+    },
+    {
+      "timestamp_s": 3.5,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.080000000000002,
+        "pack_current_a": -4.5,
+        "soc_pct": 75.0,
+        "protection_flags": 0,
+        "temperature_c": 26
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 3.6,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.07,
+        "pack_current_a": -4.3,
+        "soc_pct": 75.0,
+        "protection_flags": 0,
+        "temperature_c": 26
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 3.6,
+      "can_id": "0x200",
+      "message": "Cell voltages (selected four cells)",
+      "values": {
+        "cell_1_v": 3.266,
+        "cell_2_v": 3.2720000000000002,
+        "cell_3_v": 3.278,
+        "cell_4_v": 3.2840000000000003
+      },
+      "units": {
+        "cell_1_v": "V",
+        "cell_2_v": "V",
+        "cell_3_v": "V",
+        "cell_4_v": "V"
+      }
+    },
+    {
+      "timestamp_s": 3.7,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.07,
+        "pack_current_a": -4.2,
+        "soc_pct": 75.0,
+        "protection_flags": 0,
+        "temperature_c": 26
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 3.8,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.07,
+        "pack_current_a": -4.1000000000000005,
+        "soc_pct": 75.0,
+        "protection_flags": 0,
+        "temperature_c": 26
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 3.8,
+      "can_id": "0x200",
+      "message": "Cell voltages (selected four cells)",
+      "values": {
+        "cell_1_v": 3.265,
+        "cell_2_v": 3.271,
+        "cell_3_v": 3.277,
+        "cell_4_v": 3.283
+      },
+      "units": {
+        "cell_1_v": "V",
+        "cell_2_v": "V",
+        "cell_3_v": "V",
+        "cell_4_v": "V"
+      }
+    },
+    {
+      "timestamp_s": 3.9,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.060000000000002,
+        "pack_current_a": -4.0,
+        "soc_pct": 75.0,
+        "protection_flags": 0,
+        "temperature_c": 26
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 4.0,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.060000000000002,
+        "pack_current_a": -3.9000000000000004,
+        "soc_pct": 75.0,
+        "protection_flags": 0,
+        "temperature_c": 27
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 4.0,
+      "can_id": "0x200",
+      "message": "Cell voltages (selected four cells)",
+      "values": {
+        "cell_1_v": 3.2640000000000002,
+        "cell_2_v": 3.27,
+        "cell_3_v": 3.2760000000000002,
+        "cell_4_v": 3.282
+      },
+      "units": {
+        "cell_1_v": "V",
+        "cell_2_v": "V",
+        "cell_3_v": "V",
+        "cell_4_v": "V"
+      }
+    },
+    {
+      "timestamp_s": 4.1,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.060000000000002,
+        "pack_current_a": -3.8000000000000003,
+        "soc_pct": 75.0,
+        "protection_flags": 0,
+        "temperature_c": 27
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 4.2,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.05,
+        "pack_current_a": -3.7,
+        "soc_pct": 75.0,
+        "protection_flags": 0,
+        "temperature_c": 27
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 4.2,
+      "can_id": "0x200",
+      "message": "Cell voltages (selected four cells)",
+      "values": {
+        "cell_1_v": 3.263,
+        "cell_2_v": 3.269,
+        "cell_3_v": 3.275,
+        "cell_4_v": 3.281
+      },
+      "units": {
+        "cell_1_v": "V",
+        "cell_2_v": "V",
+        "cell_3_v": "V",
+        "cell_4_v": "V"
+      }
+    },
+    {
+      "timestamp_s": 4.3,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.05,
+        "pack_current_a": -3.6,
+        "soc_pct": 75.0,
+        "protection_flags": 0,
+        "temperature_c": 27
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 4.4,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.05,
+        "pack_current_a": -3.6,
+        "soc_pct": 75.0,
+        "protection_flags": 0,
+        "temperature_c": 27
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 4.4,
+      "can_id": "0x200",
+      "message": "Cell voltages (selected four cells)",
+      "values": {
+        "cell_1_v": 3.262,
+        "cell_2_v": 3.2680000000000002,
+        "cell_3_v": 3.274,
+        "cell_4_v": 3.2800000000000002
+      },
+      "units": {
+        "cell_1_v": "V",
+        "cell_2_v": "V",
+        "cell_3_v": "V",
+        "cell_4_v": "V"
+      }
+    },
+    {
+      "timestamp_s": 4.5,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.04,
+        "pack_current_a": 3.0,
+        "soc_pct": 75.0,
+        "protection_flags": 0,
+        "temperature_c": 27
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 4.6,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.04,
+        "pack_current_a": 3.0,
+        "soc_pct": 74.5,
+        "protection_flags": 0,
+        "temperature_c": 27
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 4.6,
+      "can_id": "0x200",
+      "message": "Cell voltages (selected four cells)",
+      "values": {
+        "cell_1_v": 3.262,
+        "cell_2_v": 3.2680000000000002,
+        "cell_3_v": 3.274,
+        "cell_4_v": 3.2800000000000002
+      },
+      "units": {
+        "cell_1_v": "V",
+        "cell_2_v": "V",
+        "cell_3_v": "V",
+        "cell_4_v": "V"
+      }
+    },
+    {
+      "timestamp_s": 4.7,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.04,
+        "pack_current_a": 3.0,
+        "soc_pct": 74.5,
+        "protection_flags": 0,
+        "temperature_c": 27
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 4.8,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.03,
+        "pack_current_a": 3.0,
+        "soc_pct": 74.5,
+        "protection_flags": 0,
+        "temperature_c": 27
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 4.8,
+      "can_id": "0x200",
+      "message": "Cell voltages (selected four cells)",
+      "values": {
+        "cell_1_v": 3.261,
+        "cell_2_v": 3.267,
+        "cell_3_v": 3.273,
+        "cell_4_v": 3.279
+      },
+      "units": {
+        "cell_1_v": "V",
+        "cell_2_v": "V",
+        "cell_3_v": "V",
+        "cell_4_v": "V"
+      }
+    },
+    {
+      "timestamp_s": 4.9,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.03,
+        "pack_current_a": 3.0,
+        "soc_pct": 74.5,
+        "protection_flags": 0,
+        "temperature_c": 27
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 5.0,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.02,
+        "pack_current_a": 3.0,
+        "soc_pct": 74.5,
+        "protection_flags": 0,
+        "temperature_c": 27
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 5.0,
+      "can_id": "0x200",
+      "message": "Cell voltages (selected four cells)",
+      "values": {
+        "cell_1_v": 3.2600000000000002,
+        "cell_2_v": 3.266,
+        "cell_3_v": 3.2720000000000002,
+        "cell_4_v": 3.278
+      },
+      "units": {
+        "cell_1_v": "V",
+        "cell_2_v": "V",
+        "cell_3_v": "V",
+        "cell_4_v": "V"
+      }
+    },
+    {
+      "timestamp_s": 5.1,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.02,
+        "pack_current_a": 3.0,
+        "soc_pct": 74.5,
+        "protection_flags": 0,
+        "temperature_c": 27
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 5.2,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.02,
+        "pack_current_a": 3.0,
+        "soc_pct": 74.5,
+        "protection_flags": 0,
+        "temperature_c": 27
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 5.2,
+      "can_id": "0x200",
+      "message": "Cell voltages (selected four cells)",
+      "values": {
+        "cell_1_v": 3.259,
+        "cell_2_v": 3.265,
+        "cell_3_v": 3.271,
+        "cell_4_v": 3.277
+      },
+      "units": {
+        "cell_1_v": "V",
+        "cell_2_v": "V",
+        "cell_3_v": "V",
+        "cell_4_v": "V"
+      }
+    },
+    {
+      "timestamp_s": 5.3,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.01,
+        "pack_current_a": 3.0,
+        "soc_pct": 74.5,
+        "protection_flags": 0,
+        "temperature_c": 27
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 5.4,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.01,
+        "pack_current_a": 3.0,
+        "soc_pct": 74.5,
+        "protection_flags": 0,
+        "temperature_c": 27
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 5.4,
+      "can_id": "0x200",
+      "message": "Cell voltages (selected four cells)",
+      "values": {
+        "cell_1_v": 3.258,
+        "cell_2_v": 3.2640000000000002,
+        "cell_3_v": 3.27,
+        "cell_4_v": 3.2760000000000002
+      },
+      "units": {
+        "cell_1_v": "V",
+        "cell_2_v": "V",
+        "cell_3_v": "V",
+        "cell_4_v": "V"
+      }
+    },
+    {
+      "timestamp_s": 5.5,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.01,
+        "pack_current_a": 3.0,
+        "soc_pct": 74.0,
+        "protection_flags": 0,
+        "temperature_c": 27
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 5.6,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.0,
+        "pack_current_a": 3.0,
+        "soc_pct": 74.0,
+        "protection_flags": 0,
+        "temperature_c": 27
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 5.6,
+      "can_id": "0x200",
+      "message": "Cell voltages (selected four cells)",
+      "values": {
+        "cell_1_v": 3.258,
+        "cell_2_v": 3.2640000000000002,
+        "cell_3_v": 3.27,
+        "cell_4_v": 3.2760000000000002
+      },
+      "units": {
+        "cell_1_v": "V",
+        "cell_2_v": "V",
+        "cell_3_v": "V",
+        "cell_4_v": "V"
+      }
+    },
+    {
+      "timestamp_s": 5.7,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.0,
+        "pack_current_a": 3.0,
+        "soc_pct": 74.0,
+        "protection_flags": 0,
+        "temperature_c": 27
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 5.8,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 26.0,
+        "pack_current_a": 3.0,
+        "soc_pct": 74.0,
+        "protection_flags": 0,
+        "temperature_c": 27
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 5.8,
+      "can_id": "0x200",
+      "message": "Cell voltages (selected four cells)",
+      "values": {
+        "cell_1_v": 3.257,
+        "cell_2_v": 3.263,
+        "cell_3_v": 3.269,
+        "cell_4_v": 3.275
+      },
+      "units": {
+        "cell_1_v": "V",
+        "cell_2_v": "V",
+        "cell_3_v": "V",
+        "cell_4_v": "V"
+      }
+    },
+    {
+      "timestamp_s": 5.9,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 25.990000000000002,
+        "pack_current_a": 3.0,
+        "soc_pct": 74.0,
+        "protection_flags": 0,
+        "temperature_c": 27
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 6.0,
+      "can_id": "0x100",
+      "message": "Pack status",
+      "values": {
+        "pack_voltage_v": 25.990000000000002,
+        "pack_current_a": 3.0,
+        "soc_pct": 74.0,
+        "protection_flags": 0,
+        "temperature_c": 28
+      },
+      "units": {
+        "pack_voltage_v": "V",
+        "pack_current_a": "A",
+        "soc_pct": "%",
+        "protection_flags": "bitmask",
+        "temperature_c": "degC"
+      }
+    },
+    {
+      "timestamp_s": 6.0,
+      "can_id": "0x200",
+      "message": "Cell voltages (selected four cells)",
+      "values": {
+        "cell_1_v": 3.2560000000000002,
+        "cell_2_v": 3.262,
+        "cell_3_v": 3.2680000000000002,
+        "cell_4_v": 3.274
+      },
+      "units": {
+        "cell_1_v": "V",
+        "cell_2_v": "V",
+        "cell_3_v": "V",
+        "cell_4_v": "V"
+      }
+    }
+  ],
+  "signals": {
+    "pack_voltage_v": [
+      [
+        0.0,
+        26.2
+      ],
+      [
+        0.1,
+        26.2
+      ],
+      [
+        0.2,
+        26.19
+      ],
+      [
+        0.3,
+        26.19
+      ],
+      [
+        0.4,
+        26.19
+      ],
+      [
+        0.5,
+        26.18
+      ],
+      [
+        0.6,
+        26.18
+      ],
+      [
+        0.7,
+        26.18
+      ],
+      [
+        0.8,
+        26.17
+      ],
+      [
+        0.9,
+        26.17
+      ],
+      [
+        1.0,
+        26.16
+      ],
+      [
+        1.1,
+        26.16
+      ],
+      [
+        1.2,
+        26.16
+      ],
+      [
+        1.3,
+        26.150000000000002
+      ],
+      [
+        1.4,
+        26.150000000000002
+      ],
+      [
+        1.5,
+        26.150000000000002
+      ],
+      [
+        1.6,
+        26.14
+      ],
+      [
+        1.7,
+        26.14
+      ],
+      [
+        1.8,
+        26.14
+      ],
+      [
+        1.9,
+        26.13
+      ],
+      [
+        2.5,
+        26.11
+      ],
+      [
+        2.6,
+        26.11
+      ],
+      [
+        2.7,
+        26.11
+      ],
+      [
+        2.8,
+        26.1
+      ],
+      [
+        2.9,
+        26.1
+      ],
+      [
+        3.0,
+        26.1
+      ],
+      [
+        3.1,
+        26.09
+      ],
+      [
+        3.2,
+        26.09
+      ],
+      [
+        3.3,
+        26.080000000000002
+      ],
+      [
+        3.4,
+        26.080000000000002
+      ],
+      [
+        3.5,
+        26.080000000000002
+      ],
+      [
+        3.6,
+        26.07
+      ],
+      [
+        3.7,
+        26.07
+      ],
+      [
+        3.8,
+        26.07
+      ],
+      [
+        3.9,
+        26.060000000000002
+      ],
+      [
+        4.0,
+        26.060000000000002
+      ],
+      [
+        4.1,
+        26.060000000000002
+      ],
+      [
+        4.2,
+        26.05
+      ],
+      [
+        4.3,
+        26.05
+      ],
+      [
+        4.4,
+        26.05
+      ],
+      [
+        4.5,
+        26.04
+      ],
+      [
+        4.6,
+        26.04
+      ],
+      [
+        4.7,
+        26.04
+      ],
+      [
+        4.8,
+        26.03
+      ],
+      [
+        4.9,
+        26.03
+      ],
+      [
+        5.0,
+        26.02
+      ],
+      [
+        5.1,
+        26.02
+      ],
+      [
+        5.2,
+        26.02
+      ],
+      [
+        5.3,
+        26.01
+      ],
+      [
+        5.4,
+        26.01
+      ],
+      [
+        5.5,
+        26.01
+      ],
+      [
+        5.6,
+        26.0
+      ],
+      [
+        5.7,
+        26.0
+      ],
+      [
+        5.8,
+        26.0
+      ],
+      [
+        5.9,
+        25.990000000000002
+      ],
+      [
+        6.0,
+        25.990000000000002
+      ]
+    ],
+    "pack_current_a": [
+      [
+        0.0,
+        -5.0
+      ],
+      [
+        0.1,
+        -5.1000000000000005
+      ],
+      [
+        0.2,
+        -5.300000000000001
+      ],
+      [
+        0.3,
+        -5.4
+      ],
+      [
+        0.4,
+        -5.6000000000000005
+      ],
+      [
+        0.5,
+        -5.7
+      ],
+      [
+        0.6,
+        -5.800000000000001
+      ],
+      [
+        0.7,
+        -6.0
+      ],
+      [
+        0.8,
+        -6.1000000000000005
+      ],
+      [
+        0.9,
+        -6.2
+      ],
+      [
+        1.0,
+        -6.300000000000001
+      ],
+      [
+        1.1,
+        -6.300000000000001
+      ],
+      [
+        1.2,
+        -6.4
+      ],
+      [
+        1.3,
+        -6.4
+      ],
+      [
+        1.4,
+        -6.5
+      ],
+      [
+        1.5,
+        -6.5
+      ],
+      [
+        1.6,
+        -6.5
+      ],
+      [
+        1.7,
+        -6.5
+      ],
+      [
+        1.8,
+        -6.5
+      ],
+      [
+        1.9,
+        -6.4
+      ],
+      [
+        2.5,
+        -5.9
+      ],
+      [
+        2.6,
+        -5.800000000000001
+      ],
+      [
+        2.7,
+        -5.6000000000000005
+      ],
+      [
+        2.8,
+        -5.5
+      ],
+      [
+        2.9,
+        -5.4
+      ],
+      [
+        3.0,
+        -5.2
+      ],
+      [
+        3.1,
+        -5.1000000000000005
+      ],
+      [
+        3.2,
+        -4.9
+      ],
+      [
+        3.3,
+        -4.800000000000001
+      ],
+      [
+        3.4,
+        -4.6000000000000005
+      ],
+      [
+        3.5,
+        -4.5
+      ],
+      [
+        3.6,
+        -4.3
+      ],
+      [
+        3.7,
+        -4.2
+      ],
+      [
+        3.8,
+        -4.1000000000000005
+      ],
+      [
+        3.9,
+        -4.0
+      ],
+      [
+        4.0,
+        -3.9000000000000004
+      ],
+      [
+        4.1,
+        -3.8000000000000003
+      ],
+      [
+        4.2,
+        -3.7
+      ],
+      [
+        4.3,
+        -3.6
+      ],
+      [
+        4.4,
+        -3.6
+      ],
+      [
+        4.5,
+        3.0
+      ],
+      [
+        4.6,
+        3.0
+      ],
+      [
+        4.7,
+        3.0
+      ],
+      [
+        4.8,
+        3.0
+      ],
+      [
+        4.9,
+        3.0
+      ],
+      [
+        5.0,
+        3.0
+      ],
+      [
+        5.1,
+        3.0
+      ],
+      [
+        5.2,
+        3.0
+      ],
+      [
+        5.3,
+        3.0
+      ],
+      [
+        5.4,
+        3.0
+      ],
+      [
+        5.5,
+        3.0
+      ],
+      [
+        5.6,
+        3.0
+      ],
+      [
+        5.7,
+        3.0
+      ],
+      [
+        5.8,
+        3.0
+      ],
+      [
+        5.9,
+        3.0
+      ],
+      [
+        6.0,
+        3.0
+      ]
+    ],
+    "soc_pct": [
+      [
+        0.0,
+        77.0
+      ],
+      [
+        0.1,
+        77.0
+      ],
+      [
+        0.2,
+        77.0
+      ],
+      [
+        0.3,
+        77.0
+      ],
+      [
+        0.4,
+        77.0
+      ],
+      [
+        0.5,
+        77.0
+      ],
+      [
+        0.6,
+        76.5
+      ],
+      [
+        0.7,
+        76.5
+      ],
+      [
+        0.8,
+        76.5
+      ],
+      [
+        0.9,
+        76.5
+      ],
+      [
+        1.0,
+        76.5
+      ],
+      [
+        1.1,
+        76.5
+      ],
+      [
+        1.2,
+        76.5
+      ],
+      [
+        1.3,
+        76.5
+      ],
+      [
+        1.4,
+        76.5
+      ],
+      [
+        1.5,
+        76.0
+      ],
+      [
+        1.6,
+        76.0
+      ],
+      [
+        1.7,
+        76.0
+      ],
+      [
+        1.8,
+        76.0
+      ],
+      [
+        1.9,
+        76.0
+      ],
+      [
+        2.5,
+        76.0
+      ],
+      [
+        2.6,
+        75.5
+      ],
+      [
+        2.7,
+        75.5
+      ],
+      [
+        2.8,
+        75.5
+      ],
+      [
+        2.9,
+        75.5
+      ],
+      [
+        3.0,
+        75.5
+      ],
+      [
+        3.1,
+        75.5
+      ],
+      [
+        3.2,
+        75.5
+      ],
+      [
+        3.3,
+        75.5
+      ],
+      [
+        3.4,
+        75.5
+      ],
+      [
+        3.5,
+        75.0
+      ],
+      [
+        3.6,
+        75.0
+      ],
+      [
+        3.7,
+        75.0
+      ],
+      [
+        3.8,
+        75.0
+      ],
+      [
+        3.9,
+        75.0
+      ],
+      [
+        4.0,
+        75.0
+      ],
+      [
+        4.1,
+        75.0
+      ],
+      [
+        4.2,
+        75.0
+      ],
+      [
+        4.3,
+        75.0
+      ],
+      [
+        4.4,
+        75.0
+      ],
+      [
+        4.5,
+        75.0
+      ],
+      [
+        4.6,
+        74.5
+      ],
+      [
+        4.7,
+        74.5
+      ],
+      [
+        4.8,
+        74.5
+      ],
+      [
+        4.9,
+        74.5
+      ],
+      [
+        5.0,
+        74.5
+      ],
+      [
+        5.1,
+        74.5
+      ],
+      [
+        5.2,
+        74.5
+      ],
+      [
+        5.3,
+        74.5
+      ],
+      [
+        5.4,
+        74.5
+      ],
+      [
+        5.5,
+        74.0
+      ],
+      [
+        5.6,
+        74.0
+      ],
+      [
+        5.7,
+        74.0
+      ],
+      [
+        5.8,
+        74.0
+      ],
+      [
+        5.9,
+        74.0
+      ],
+      [
+        6.0,
+        74.0
+      ]
+    ],
+    "protection_flags": [
+      [
+        0.0,
+        0
+      ],
+      [
+        0.1,
+        0
+      ],
+      [
+        0.2,
+        0
+      ],
+      [
+        0.3,
+        0
+      ],
+      [
+        0.4,
+        0
+      ],
+      [
+        0.5,
+        0
+      ],
+      [
+        0.6,
+        0
+      ],
+      [
+        0.7,
+        0
+      ],
+      [
+        0.8,
+        0
+      ],
+      [
+        0.9,
+        0
+      ],
+      [
+        1.0,
+        0
+      ],
+      [
+        1.1,
+        0
+      ],
+      [
+        1.2,
+        0
+      ],
+      [
+        1.3,
+        0
+      ],
+      [
+        1.4,
+        0
+      ],
+      [
+        1.5,
+        0
+      ],
+      [
+        1.6,
+        0
+      ],
+      [
+        1.7,
+        0
+      ],
+      [
+        1.8,
+        0
+      ],
+      [
+        1.9,
+        0
+      ],
+      [
+        2.5,
+        0
+      ],
+      [
+        2.6,
+        0
+      ],
+      [
+        2.7,
+        0
+      ],
+      [
+        2.8,
+        0
+      ],
+      [
+        2.9,
+        0
+      ],
+      [
+        3.0,
+        0
+      ],
+      [
+        3.1,
+        0
+      ],
+      [
+        3.2,
+        0
+      ],
+      [
+        3.3,
+        0
+      ],
+      [
+        3.4,
+        0
+      ],
+      [
+        3.5,
+        0
+      ],
+      [
+        3.6,
+        0
+      ],
+      [
+        3.7,
+        0
+      ],
+      [
+        3.8,
+        0
+      ],
+      [
+        3.9,
+        0
+      ],
+      [
+        4.0,
+        0
+      ],
+      [
+        4.1,
+        0
+      ],
+      [
+        4.2,
+        0
+      ],
+      [
+        4.3,
+        0
+      ],
+      [
+        4.4,
+        0
+      ],
+      [
+        4.5,
+        0
+      ],
+      [
+        4.6,
+        0
+      ],
+      [
+        4.7,
+        0
+      ],
+      [
+        4.8,
+        0
+      ],
+      [
+        4.9,
+        0
+      ],
+      [
+        5.0,
+        0
+      ],
+      [
+        5.1,
+        0
+      ],
+      [
+        5.2,
+        0
+      ],
+      [
+        5.3,
+        0
+      ],
+      [
+        5.4,
+        0
+      ],
+      [
+        5.5,
+        0
+      ],
+      [
+        5.6,
+        0
+      ],
+      [
+        5.7,
+        0
+      ],
+      [
+        5.8,
+        0
+      ],
+      [
+        5.9,
+        0
+      ],
+      [
+        6.0,
+        0
+      ]
+    ],
+    "temperature_c": [
+      [
+        0.0,
+        25
+      ],
+      [
+        0.1,
+        25
+      ],
+      [
+        0.2,
+        25
+      ],
+      [
+        0.3,
+        25
+      ],
+      [
+        0.4,
+        25
+      ],
+      [
+        0.5,
+        25
+      ],
+      [
+        0.6,
+        25
+      ],
+      [
+        0.7,
+        25
+      ],
+      [
+        0.8,
+        25
+      ],
+      [
+        0.9,
+        25
+      ],
+      [
+        1.0,
+        25
+      ],
+      [
+        1.1,
+        25
+      ],
+      [
+        1.2,
+        25
+      ],
+      [
+        1.3,
+        25
+      ],
+      [
+        1.4,
+        25
+      ],
+      [
+        1.5,
+        25
+      ],
+      [
+        1.6,
+        25
+      ],
+      [
+        1.7,
+        25
+      ],
+      [
+        1.8,
+        25
+      ],
+      [
+        1.9,
+        25
+      ],
+      [
+        2.5,
+        26
+      ],
+      [
+        2.6,
+        26
+      ],
+      [
+        2.7,
+        26
+      ],
+      [
+        2.8,
+        26
+      ],
+      [
+        2.9,
+        26
+      ],
+      [
+        3.0,
+        26
+      ],
+      [
+        3.1,
+        26
+      ],
+      [
+        3.2,
+        26
+      ],
+      [
+        3.3,
+        26
+      ],
+      [
+        3.4,
+        26
+      ],
+      [
+        3.5,
+        26
+      ],
+      [
+        3.6,
+        26
+      ],
+      [
+        3.7,
+        26
+      ],
+      [
+        3.8,
+        26
+      ],
+      [
+        3.9,
+        26
+      ],
+      [
+        4.0,
+        27
+      ],
+      [
+        4.1,
+        27
+      ],
+      [
+        4.2,
+        27
+      ],
+      [
+        4.3,
+        27
+      ],
+      [
+        4.4,
+        27
+      ],
+      [
+        4.5,
+        27
+      ],
+      [
+        4.6,
+        27
+      ],
+      [
+        4.7,
+        27
+      ],
+      [
+        4.8,
+        27
+      ],
+      [
+        4.9,
+        27
+      ],
+      [
+        5.0,
+        27
+      ],
+      [
+        5.1,
+        27
+      ],
+      [
+        5.2,
+        27
+      ],
+      [
+        5.3,
+        27
+      ],
+      [
+        5.4,
+        27
+      ],
+      [
+        5.5,
+        27
+      ],
+      [
+        5.6,
+        27
+      ],
+      [
+        5.7,
+        27
+      ],
+      [
+        5.8,
+        27
+      ],
+      [
+        5.9,
+        27
+      ],
+      [
+        6.0,
+        28
+      ]
+    ],
+    "cell_1_v": [
+      [
+        0.0,
+        3.2800000000000002
+      ],
+      [
+        0.2,
+        3.279
+      ],
+      [
+        0.4,
+        3.278
+      ],
+      [
+        0.6,
+        3.278
+      ],
+      [
+        0.8,
+        3.277
+      ],
+      [
+        1.0,
+        3.2760000000000002
+      ],
+      [
+        1.2,
+        3.275
+      ],
+      [
+        1.4,
+        3.274
+      ],
+      [
+        1.6,
+        3.274
+      ],
+      [
+        1.8,
+        3.273
+      ],
+      [
+        2.0,
+        3.2720000000000002
+      ],
+      [
+        2.2,
+        3.271
+      ],
+      [
+        2.4,
+        3.27
+      ],
+      [
+        2.6,
+        3.27
+      ],
+      [
+        2.8,
+        3.269
+      ],
+      [
+        3.2,
+        3.267
+      ],
+      [
+        3.4,
+        3.266
+      ],
+      [
+        3.6,
+        3.266
+      ],
+      [
+        3.8,
+        3.265
+      ],
+      [
+        4.0,
+        3.2640000000000002
+      ],
+      [
+        4.2,
+        3.263
+      ],
+      [
+        4.4,
+        3.262
+      ],
+      [
+        4.6,
+        3.262
+      ],
+      [
+        4.8,
+        3.261
+      ],
+      [
+        5.0,
+        3.2600000000000002
+      ],
+      [
+        5.2,
+        3.259
+      ],
+      [
+        5.4,
+        3.258
+      ],
+      [
+        5.6,
+        3.258
+      ],
+      [
+        5.8,
+        3.257
+      ],
+      [
+        6.0,
+        3.2560000000000002
+      ]
+    ],
+    "cell_2_v": [
+      [
+        0.0,
+        3.286
+      ],
+      [
+        0.2,
+        3.285
+      ],
+      [
+        0.4,
+        3.2840000000000003
+      ],
+      [
+        0.6,
+        3.2840000000000003
+      ],
+      [
+        0.8,
+        3.283
+      ],
+      [
+        1.0,
+        3.282
+      ],
+      [
+        1.2,
+        3.281
+      ],
+      [
+        1.4,
+        3.2800000000000002
+      ],
+      [
+        1.6,
+        3.2800000000000002
+      ],
+      [
+        1.8,
+        3.279
+      ],
+      [
+        2.0,
+        3.278
+      ],
+      [
+        2.2,
+        3.277
+      ],
+      [
+        2.4,
+        3.2760000000000002
+      ],
+      [
+        2.6,
+        3.2760000000000002
+      ],
+      [
+        2.8,
+        3.275
+      ],
+      [
+        3.2,
+        3.273
+      ],
+      [
+        3.4,
+        3.2720000000000002
+      ],
+      [
+        3.6,
+        3.2720000000000002
+      ],
+      [
+        3.8,
+        3.271
+      ],
+      [
+        4.0,
+        3.27
+      ],
+      [
+        4.2,
+        3.269
+      ],
+      [
+        4.4,
+        3.2680000000000002
+      ],
+      [
+        4.6,
+        3.2680000000000002
+      ],
+      [
+        4.8,
+        3.267
+      ],
+      [
+        5.0,
+        3.266
+      ],
+      [
+        5.2,
+        3.265
+      ],
+      [
+        5.4,
+        3.2640000000000002
+      ],
+      [
+        5.6,
+        3.2640000000000002
+      ],
+      [
+        5.8,
+        3.263
+      ],
+      [
+        6.0,
+        3.262
+      ]
+    ],
+    "cell_3_v": [
+      [
+        0.0,
+        3.2920000000000003
+      ],
+      [
+        0.2,
+        3.291
+      ],
+      [
+        0.4,
+        3.29
+      ],
+      [
+        0.6,
+        3.29
+      ],
+      [
+        0.8,
+        3.289
+      ],
+      [
+        1.0,
+        3.2880000000000003
+      ],
+      [
+        1.2,
+        3.287
+      ],
+      [
+        1.4,
+        3.286
+      ],
+      [
+        1.6,
+        3.286
+      ],
+      [
+        1.8,
+        3.285
+      ],
+      [
+        2.0,
+        3.2840000000000003
+      ],
+      [
+        2.2,
+        3.283
+      ],
+      [
+        2.4,
+        3.282
+      ],
+      [
+        2.6,
+        3.282
+      ],
+      [
+        2.8,
+        3.281
+      ],
+      [
+        3.2,
+        3.279
+      ],
+      [
+        3.4,
+        3.278
+      ],
+      [
+        3.6,
+        3.278
+      ],
+      [
+        3.8,
+        3.277
+      ],
+      [
+        4.0,
+        3.2760000000000002
+      ],
+      [
+        4.2,
+        3.275
+      ],
+      [
+        4.4,
+        3.274
+      ],
+      [
+        4.6,
+        3.274
+      ],
+      [
+        4.8,
+        3.273
+      ],
+      [
+        5.0,
+        3.2720000000000002
+      ],
+      [
+        5.2,
+        3.271
+      ],
+      [
+        5.4,
+        3.27
+      ],
+      [
+        5.6,
+        3.27
+      ],
+      [
+        5.8,
+        3.269
+      ],
+      [
+        6.0,
+        3.2680000000000002
+      ]
+    ],
+    "cell_4_v": [
+      [
+        0.0,
+        3.298
+      ],
+      [
+        0.2,
+        3.297
+      ],
+      [
+        0.4,
+        3.2960000000000003
+      ],
+      [
+        0.6,
+        3.2960000000000003
+      ],
+      [
+        0.8,
+        3.295
+      ],
+      [
+        1.0,
+        3.294
+      ],
+      [
+        1.2,
+        3.293
+      ],
+      [
+        1.4,
+        3.2920000000000003
+      ],
+      [
+        1.6,
+        3.2920000000000003
+      ],
+      [
+        1.8,
+        3.291
+      ],
+      [
+        2.0,
+        3.29
+      ],
+      [
+        2.2,
+        3.289
+      ],
+      [
+        2.4,
+        3.2880000000000003
+      ],
+      [
+        2.6,
+        3.2880000000000003
+      ],
+      [
+        2.8,
+        3.287
+      ],
+      [
+        3.2,
+        3.285
+      ],
+      [
+        3.4,
+        3.2840000000000003
+      ],
+      [
+        3.6,
+        3.2840000000000003
+      ],
+      [
+        3.8,
+        3.283
+      ],
+      [
+        4.0,
+        3.282
+      ],
+      [
+        4.2,
+        3.281
+      ],
+      [
+        4.4,
+        3.2800000000000002
+      ],
+      [
+        4.6,
+        3.2800000000000002
+      ],
+      [
+        4.8,
+        3.279
+      ],
+      [
+        5.0,
+        3.278
+      ],
+      [
+        5.2,
+        3.277
+      ],
+      [
+        5.4,
+        3.2760000000000002
+      ],
+      [
+        5.6,
+        3.2760000000000002
+      ],
+      [
+        5.8,
+        3.275
+      ],
+      [
+        6.0,
+        3.274
+      ]
+    ]
+  },
+  "gaps": [
+    {
+      "can_id": "0x100",
+      "start_s": 1.9,
+      "end_s": 2.5,
+      "interval_s": 0.6,
+      "expected_period_s": 0.1,
+      "estimated_missing_frames": 5
+    },
+    {
+      "can_id": "0x200",
+      "start_s": 2.8,
+      "end_s": 3.2,
+      "interval_s": 0.4,
+      "expected_period_s": 0.2,
+      "estimated_missing_frames": 1
+    }
+  ],
+  "issues": [
+    {
+      "line": 90,
+      "kind": "malformed_row",
+      "detail": "Timestamp must be finite and nonnegative"
+    },
+    {
+      "line": 91,
+      "kind": "malformed_row",
+      "detail": "non-hexadecimal number found in fromhex() arg at position 0"
+    },
+    {
+      "line": 0,
+      "kind": "out_of_order",
+      "detail": "Valid rows were stable-sorted by timestamp before per-ID timing analysis."
+    },
+    {
+      "line": 88,
+      "kind": "invalid_dlc",
+      "detail": "Expected DLC 8, received 2"
+    },
+    {
+      "line": 89,
+      "kind": "unknown_id",
+      "detail": "No schema for 0x777; skipped."
+    }
+  ],
+  "data_origin": "Synthetic demonstration data with intentional faults"
+}
